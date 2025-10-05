@@ -89,7 +89,6 @@ class CustomProductCard extends StatelessWidget {
                           ),
                           IconButton(
                             onPressed: () {
-                              // TODO: Implement add to cart functionality
                             },
                             style: IconButton.styleFrom(
                               backgroundColor: colorScheme.primary,
@@ -112,7 +111,6 @@ class CustomProductCard extends StatelessWidget {
             right: 8,
             child: InkWell(
               onTap: () {
-                //TODO: Implement favorite toggle functionality
               },
               child: CircleAvatar(
                 backgroundColor: colorScheme.onPrimary,

@@ -9,12 +9,15 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  injectable:
+  get_it: 
+
 
   cupertino_icons: ^1.0.8
-  flutter_native_splash:
-  icons_launcher:
-  flutter_bloc:
-  icons_plus:
+  flutter_native_splash: ^2.4.1
+  icons_launcher: ^3.0.3
+  flutter_bloc: ^9.0.0
+  icons_plus: ^5.0.0
   flutter_localizations:
     sdk: flutter
   intl: any
@@ -22,12 +25,18 @@ dependencies:
   google_fonts: ^6.2.1
   dots_indicator: ^4.0.1
   cached_network_image: ^3.4.1
+  retrofit:
+  logger:
+  json_annotation:   
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-
-  flutter_lints: ^5.0.0
+  inject_generator:   
+  build_runner: 
+  flutter_lints: ^6.0.0
+  retrofit_generator:
+  json_serializable:
 
 flutter:
   uses-material-design: true

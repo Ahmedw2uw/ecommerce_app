@@ -16,7 +16,6 @@ class SearchAndCartWidget extends StatelessWidget {
           const Expanded(child: CustomSearchField()),
           InkWell(
             onTap: () {
-              // TODO: Implement cart navigation
             },
             child: SvgPicture.asset(AppSvgs.cartIcon),
           ),

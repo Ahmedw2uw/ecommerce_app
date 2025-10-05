@@ -11,7 +11,6 @@ class CategoryWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: () {
-        // TODO: Implement category tap action
       },
       child: Column(
         spacing: 8,

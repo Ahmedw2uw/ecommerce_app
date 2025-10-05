@@ -22,7 +22,6 @@ class SectionTitle extends StatelessWidget {
               visible: viewAllVisibility ?? false,
               child: TextButton(
                 onPressed: () {
-                  // TODO: Implement view all action
                 },
                 child: Text(
                   locale.viewAll,
