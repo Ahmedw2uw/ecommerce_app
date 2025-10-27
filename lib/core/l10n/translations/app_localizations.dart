@@ -104,6 +104,66 @@ abstract class AppLocalizations {
   /// **'Route'**
   String get appName;
 
+  /// No description provided for @welcomeBackToRoute.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome back to Route'**
+  String get welcomeBackToRoute;
+
+  /// No description provided for @pleaseSignInWithYourMail.
+  ///
+  /// In en, this message translates to:
+  /// **'Please sign in with your mail'**
+  String get pleaseSignInWithYourMail;
+
+  /// No description provided for @mail.
+  ///
+  /// In en, this message translates to:
+  /// **'Mail'**
+  String get mail;
+
+  /// No description provided for @password.
+  ///
+  /// In en, this message translates to:
+  /// **'Password'**
+  String get password;
+
+  /// No description provided for @signIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in'**
+  String get signIn;
+
+  /// No description provided for @dontHaveAnAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Don\'t have an account?'**
+  String get dontHaveAnAccount;
+
+  /// No description provided for @createAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Create account'**
+  String get createAccount;
+
+  /// No description provided for @forgetPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Forget password'**
+  String get forgetPassword;
+
+  /// No description provided for @enterYourMail.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your mail'**
+  String get enterYourMail;
+
+  /// No description provided for @enterYourPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your password'**
+  String get enterYourPassword;
+
   /// No description provided for @searchHintText.
   ///
   /// In en, this message translates to:
